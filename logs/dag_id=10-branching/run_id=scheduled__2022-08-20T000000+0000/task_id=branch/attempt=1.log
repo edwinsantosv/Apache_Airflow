@@ -1,0 +1,16 @@
+{"timestamp":"2025-11-14T05:15:34.712173Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-14T05:15:34.713680Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/10-branching.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-14T05:15:34.746455Z","level":"warning","event":"The `airflow.operators.bash.BashOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.bash.BashOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/10-branching.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2025-11-14T05:15:34.746745Z","level":"warning","event":"The `airflow.operators.python.BranchPythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.BranchPythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/10-branching.py","lineno":3,"logger":"py.warnings"}
+{"timestamp":"2025-11-14T05:15:34.849042Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-11-14T05:15:34.850328Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-11-14T05:15:34.850902Z","level":"info","event":"Current task name:branch","logger":"task.stdout"}
+{"timestamp":"2025-11-14T05:15:34.851401Z","level":"info","event":"Dag name:10-branching","logger":"task.stdout"}
+{"timestamp":"2025-11-14T05:15:34.853040Z","level":"info","event":"Done. Returned value was: finish_22_june","logger":"airflow.task.operators.airflow.providers.standard.operators.python.BranchPythonOperator","filename":"python.py","lineno":218}
+{"timestamp":"2025-11-14T05:15:34.853277Z","level":"info","event":"Branch into finish_22_june","logger":"airflow.task.operators.airflow.providers.standard.operators.python.BranchPythonOperator","filename":"branch.py","lineno":44}
+{"timestamp":"2025-11-14T05:15:34.854283Z","level":"info","event":"Following branch {'finish_22_june'}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.BranchPythonOperator","filename":"skipmixin.py","lineno":152}
+{"timestamp":"2025-11-14T05:15:34.855398Z","level":"info","event":"Skipping tasks [('start_23_june', -1)]","logger":"airflow.task.operators.airflow.providers.standard.operators.python.BranchPythonOperator","filename":"skipmixin.py","lineno":191}
+{"timestamp":"2025-11-14T05:15:34.904137Z","level":"info","event":"Skipping downstream tasks.","logger":"task","filename":"task_runner.py","lineno":935}
+{"timestamp":"2025-11-14T05:15:35.006523Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-11-14T05:15:35.007248Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-11-14T05:15:35.013643Z","level":"info","event":"Task operator:<Task(BranchPythonOperator): branch>","logger":"task.stdout"}

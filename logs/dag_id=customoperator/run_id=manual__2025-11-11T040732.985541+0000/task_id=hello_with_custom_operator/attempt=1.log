@@ -1,0 +1,11 @@
+{"timestamp":"2025-11-11T04:09:21.947611Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-11T04:09:21.949120Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/4-customoperator.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-11T04:09:21.981194Z","level":"warning","event":"The `airflow.models.baseoperator.BaseOperator` attribute is deprecated. Please use `'airflow.sdk.bases.operator.BaseOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hellooperator.py","lineno":1,"logger":"py.warnings"}
+{"timestamp":"2025-11-11T04:09:21.983844Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-11-11T04:09:21.984348Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-11-11T04:09:21.984864Z","level":"info","event":"Current task name:hello_with_custom_operator","logger":"task.stdout"}
+{"timestamp":"2025-11-11T04:09:21.985294Z","level":"info","event":"Dag name:customoperator","logger":"task.stdout"}
+{"timestamp":"2025-11-11T04:09:21.985702Z","level":"info","event":"Hola, Edwin!","logger":"task.stdout"}
+{"timestamp":"2025-11-11T04:09:22.009886Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-11-11T04:09:22.010448Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-11-11T04:09:22.011058Z","level":"info","event":"Task operator:<Task(HelloOperator): hello_with_custom_operator>","logger":"task.stdout"}
